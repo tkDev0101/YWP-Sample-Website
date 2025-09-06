@@ -1,0 +1,583 @@
+ywp school website template structure 
+
+ - index.html
+ - styles.css
+ - main.js
+
+
+
+================================================================
+ - index.html
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yellowwood Park Primary — Home</title>
+  <meta name="description" content="Yellowwood Park Primary School — simple, modern site prototype" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <!-- simple inline SVG logo -->
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="2" y="8" width="20" height="12" rx="2" fill="var(--accent)"></rect>
+          <path d="M6 8V6a6 6 0 0 1 12 0v2" fill="none" stroke="#fff" stroke-width="1.2"/>
+        </svg>
+        <span class="school-name">Yellowwood Park Primary</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only">Menu</span>
+          <span class="hamburger"></span>
+        </button>
+
+        <ul id="site-menu" class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#staff">Staff</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a class="btn btn-cta" href="#admissions">Admissions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero" style="--hero:url('assets/images/hero.jpg')">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Welcome to <strong>Yellowwood Park Primary</strong></h1>
+          <p class="lead">A caring community, curious minds and confident learners. Modern facilities, strong values.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#about">Our Values</a>
+            <a class="btn btn-outline" href="#admissions">Admissions</a>
+          </div>
+        </div>
+
+        <aside class="quick-cards" aria-hidden="true">
+          <div class="card small">
+            <strong>Latest News</strong>
+            <p>School reopens on 7 Jan — welcome back!</p>
+          </div>
+          <div class="card small">
+            <strong>Upcoming</strong>
+            <p>Sports Day — 12 March</p>
+          </div>
+          <div class="card small">
+            <strong>Contact</strong>
+            <p>admin@yellowwoodpark.edu</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <header class="section-header">
+        <h2>About Us</h2>
+        <p class="muted">A brief introduction to our mission and what we believe in.</p>
+      </header>
+      <div class="grid-2">
+        <div>
+          <h3>Our Mission</h3>
+          <p>To nurture responsible, confident, and curious learners in a safe, supportive environment.</p>
+          <ul class="bullets">
+            <li>Inclusive learning</li>
+            <li>Student-centred approaches</li>
+            <li>Community engagement</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Why Choose Us</h3>
+          <p>Small class sizes, experienced teachers and a curriculum focused on both academic and character development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="section alt-bg">
+      <div class="container">
+        <header class="section-header">
+          <h2>News & Announcements</h2>
+          <p class="muted">Recent posts and notices</p>
+        </header>
+
+        <div class="card-grid">
+          <article class="card news-card">
+            <time datetime="2025-03-12" class="news-date">Mar 12, 2025</time>
+            <h4>Term 2 Progress Reports</h4>
+            <p>Reports will be available from Friday. Parents may book online consultations.</p>
+            <a class="read-more" href="#contact">Read more →</a>
+          </article>
+
+          <article class="card news-card">
+            <time datetime="2025-02-05" class="news-date">Feb 05, 2025</time>
+            <h4>New Library Books Arrived</h4>
+            <p>We added 120 new fiction and non-fiction titles to the library.</p>
+            <a class="read-more" href="#contact">Read more →</a>
+          </article>
+
+          <article class="card news-card">
+            <time datetime="2025-01-15" class="news-date">Jan 15, 2025</time>
+            <h4>Welcome Picnic for New Families</h4>
+            <p>Join us for a casual meet-and-greet on the school field.</p>
+            <a class="read-more" href="#contact">Read more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="section container">
+      <header class="section-header">
+        <h2>Upcoming Events</h2>
+        <p class="muted">Mark your calendar</p>
+      </header>
+
+      <div class="events-grid">
+        <div class="event">
+          <div class="event-date"><span>12</span><small>Mar</small></div>
+          <div>
+            <h4>Sports Day</h4>
+            <p>All grades. Parents welcome. Gates open at 08:00.</p>
+          </div>
+        </div>
+
+        <div class="event">
+          <div class="event-date"><span>25</span><small>Apr</small></div>
+          <div>
+            <h4>Parent-Teacher Meetings</h4>
+            <p>Scheduled slots — book via the office.</p>
+          </div>
+        </div>
+
+        <div class="event">
+          <div class="event-date"><span>05</span><small>Jun</small></div>
+          <div>
+            <h4>Winter Concert</h4>
+            <p>Choir and music ensemble performing. Venue: School Hall.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAFF -->
+    <section id="staff" class="section alt-bg">
+      <div class="container">
+        <header class="section-header">
+          <h2>Meet Our Staff</h2>
+          <p class="muted">Dedicated teachers and support staff</p>
+        </header>
+
+        <div class="people-grid">
+          <figure class="person card">
+            <img src="assets/images/staff1.jpg" alt="Ms Jane Doe — Principal">
+            <figcaption>
+              <strong>Ms Jane Doe</strong>
+              <small>Principal</small>
+            </figcaption>
+          </figure>
+
+          <figure class="person card">
+            <img src="assets/images/staff2.jpg" alt="Mr John Smith — Grade 4">
+            <figcaption>
+              <strong>Mr John Smith</strong>
+              <small>Grade 4 Teacher</small>
+            </figcaption>
+          </figure>
+
+          <figure class="person card">
+            <img src="assets/images/staff3.jpg" alt="Ms Anna Lee — Music">
+            <figcaption>
+              <strong>Ms Anna Lee</strong>
+              <small>Music Teacher</small>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section container">
+      <header class="section-header">
+        <h2>Gallery</h2>
+        <p class="muted">A glimpse of life at school</p>
+      </header>
+
+      <div class="gallery-grid">
+        <img src="assets/images/gallery1.jpg" alt="Students playing outside">
+        <img src="assets/images/gallery2.jpg" alt="Classroom activity">
+        <img src="assets/images/gallery3.jpg" alt="Art projects on display">
+        <img src="assets/images/gallery4.jpg" alt="School choir performing">
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt-bg">
+      <div class="container contact-grid">
+        <div>
+          <header class="section-header">
+            <h2>Contact & Visit</h2>
+            <p class="muted">Get in touch or schedule a visit</p>
+          </header>
+
+          <address class="card contact-card">
+            <p><strong>Yellowwood Park Primary</strong></p>
+            <p>12 Park Road, Yellowwood — Durban</p>
+            <p>Email: <a href="mailto:admin@yellowwoodpark.edu">admin@yellowwoodpark.edu</a></p>
+            <p>Phone: +27 31 000 0000</p>
+          </address>
+
+          <form class="card contact-form" action="mailto:admin@yellowwoodpark.edu" method="post" enctype="text/plain">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send message</button>
+              <button class="btn btn-outline" type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+
+        <div>
+          <div class="card map-card" aria-hidden="true">
+            <!-- Placeholder for map — replace with embed or static image -->
+            <div class="map-placeholder">Map preview (replace with Google Maps iframe)</div>
+          </div>
+
+          <div class="card">
+            <h4>Office hours</h4>
+            <p>Mon–Fri: 07:30 — 15:30</p>
+            <a class="btn" href="#admissions">Admissions Info</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Yellowwood Park Primary</strong> — © <span id="year"></span></p>
+        <p class="muted">Registered School • Creating confident learners</p>
+      </div>
+
+      <div class="footer-actions">
+        <nav aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+================================================================
+ - styles.css
+
+
+/* styles.css
+   Simple, modern school theme — edit colors in :root
+*/
+
+:root{
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --text: #0f1724;
+  --muted: #6b7280;
+  --accent: #2d6a4f;     /* deep green */
+  --primary: #ffcc33;    /* warm school yellow */
+  --glass: rgba(255,255,255,0.65);
+
+  --max-width: 1100px;
+  --radius: 12px;
+  --gap: 1.25rem;
+}
+
+* { box-sizing: border-box; }
+html,body { height:100%; }
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background: linear-gradient(180deg,var(--bg),#fff);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  font-size:16px;
+}
+
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:1.25rem;
+}
+
+/* Header */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:30;
+  backdrop-filter: blur(6px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));
+  border-bottom:1px solid rgba(15,23,36,0.04);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  justify-content:space-between;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:0.75rem;
+  text-decoration:none;
+  color:var(--text);
+}
+.logo svg { border-radius:8px; }
+.school-name { font-weight:600; letter-spacing:0.2px; }
+
+/* Nav */
+.main-nav{ display:flex; align-items:center; gap:1rem; }
+.nav-list{
+  list-style:none;
+  display:flex;
+  gap:1rem;
+  margin:0;
+  padding:0;
+}
+.nav-list a{
+  text-decoration:none;
+  color:var(--muted);
+  padding:0.25rem 0.4rem;
+  border-radius:8px;
+  font-weight:500;
+}
+.nav-list a:hover, .nav-list a:focus { color:var(--text); background: rgba(0,0,0,0.03); }
+
+.btn{
+  display:inline-block;
+  padding:0.55rem 0.9rem;
+  border-radius:10px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+}
+.btn-outline{
+  background:transparent;
+  border:1px solid rgba(15,23,36,0.08);
+  color:var(--text);
+}
+
+/* nav toggle — mobile */
+.nav-toggle{ display:none; background:none; border:0; padding:6px; cursor:pointer; }
+.hamburger{ width:22px; height:2px; background:var(--text); display:block; position:relative; }
+.hamburger::before,.hamburger::after{ content:""; position:absolute; left:0; right:0; height:2px; background:var(--text); }
+.hamburger::before{ top:-6px; }
+.hamburger::after{ top:6px; }
+
+.sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+/* HERO */
+.hero{
+  padding:3.25rem 0;
+  background-image: var(--hero);
+  background-size:cover;
+  background-position:center;
+  color:#082020;
+  position:relative;
+  border-bottom:1px solid rgba(15,23,36,0.04);
+}
+.hero::after{
+  content:"";
+  position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(255,252,220,0.85), rgba(255,252,220,0.85));
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;
+  z-index:2;
+  display:flex;
+  gap:2rem;
+  align-items:flex-start;
+  justify-content:space-between;
+}
+.hero-copy{ max-width:60ch; }
+.hero h1{ font-size:clamp(1.6rem, 3.4vw, 2.6rem); margin:0 0 0.5rem; }
+.lead{ color:var(--muted); margin:0 0 1rem; }
+
+.quick-cards{ display:flex; flex-direction:column; gap:0.75rem; min-width:220px; }
+.card.small{ background:var(--card); padding:0.8rem; border-radius:10px; box-shadow: 0 6px 20px rgba(18,38,63,0.06); }
+
+/* Sections */
+.section{ padding:3rem 0; }
+.alt-bg{ background: linear-gradient(180deg,#fff,#fbfdff); }
+.section-header h2{ margin:0 0 0.4rem; font-size:1.2rem; }
+.section-header .muted{ color:var(--muted); margin:0 0 1rem; }
+
+/* grids */
+.grid-2{ display:grid; grid-template-columns:1fr; gap:1rem; }
+@media(min-width:920px){ .grid-2{ grid-template-columns:1fr 1fr; } }
+
+.card-grid{ display:grid; gap:1rem; grid-template-columns:1fr; }
+@media(min-width:760px){ .card-grid{ grid-template-columns:repeat(3,1fr); } }
+
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:1rem;
+  box-shadow: 0 6px 30px rgba(11,22,43,0.04);
+}
+
+/* events */
+.events-grid{ display:grid; gap:1rem; }
+@media(min-width:760px){ .events-grid{ grid-template-columns:repeat(3,1fr); } }
+.event{ display:flex; gap:1rem; align-items:center; }
+.event-date{
+  background:linear-gradient(180deg,var(--primary), #f2b400);
+  color:#082020;
+  padding:0.6rem 0.7rem;
+  border-radius:10px;
+  text-align:center;
+  min-width:56px;
+}
+.event-date span{ display:block; font-weight:700; font-size:1.2rem; }
+
+/* people grid */
+.people-grid{ display:grid; gap:1rem; grid-template-columns:repeat(2,1fr); }
+@media(min-width:760px){ .people-grid{ grid-template-columns:repeat(3,1fr); } }
+.person img{ width:100%; height:220px; object-fit:cover; border-radius:10px 10px 6px 6px; }
+
+/* gallery */
+.gallery-grid{ display:grid; gap:0.5rem; grid-template-columns:repeat(2,1fr); }
+@media(min-width:920px){ .gallery-grid{ grid-template-columns:repeat(4,1fr); } }
+.gallery-grid img{ width:100%; height:160px; object-fit:cover; border-radius:8px; }
+
+/* contact */
+.contact-grid{ display:grid; gap:1rem; grid-template-columns:1fr; }
+@media(min-width:920px){ .contact-grid{ grid-template-columns:1fr 360px; } }
+.contact-form label{ display:block; margin-bottom:0.6rem; }
+.contact-form input, .contact-form textarea{
+  width:100%; padding:0.6rem; border-radius:8px; border:1px solid rgba(15,23,36,0.06);
+  font-size:0.95rem;
+}
+
+/* footer */
+.site-footer{ padding:1.25rem 0; background:transparent; border-top:1px solid rgba(15,23,36,0.04); }
+.footer-inner{ display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+
+/* small screens */
+@media(max-width:920px){
+  .nav-list{ display:none; position:absolute; right:1.25rem; top:64px; background:var(--card); padding:0.6rem; border-radius:10px; box-shadow:0 8px 30px rgba(11,22,43,0.08); flex-direction:column; }
+  .nav-toggle{ display:inline-block; }
+  .hero-inner{ flex-direction:column; }
+  .quick-cards{ flex-direction:row; gap:0.6rem; width:100%; }
+  .people-grid{ grid-template-columns:repeat(2,1fr); }
+}
+
+/* utility */
+.muted{ color:var(--muted); }
+.bullets{ padding-left:1.2rem; color:var(--muted); }
+.read-more{ display:inline-block; margin-top:0.6rem; color:var(--accent); text-decoration:none; font-weight:600; }
+
+/* focus states */
+a:focus, button:focus, input:focus, textarea:focus { outline:3px solid rgba(45,106,79,0.12); outline-offset:2px; border-color:var(--accent); }
+
+/* small tweaks for visuals */
+.card-grid .card { min-height:140px; display:flex; flex-direction:column; justify-content:space-between; }
+
+
+
+
+================================================================
+ - main.js
+
+
+
+
+// main.js — small helpers: mobile menu, smooth scroll, year update, reveal-on-scroll
+
+document.addEventListener('DOMContentLoaded', () => {
+  // year
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const siteMenu = document.getElementById('site-menu');
+  navToggle && navToggle.addEventListener('click', () => {
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!expanded));
+    siteMenu.style.display = expanded ? 'none' : 'flex';
+  });
+
+  // smooth scroll for internal links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e){
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+        // close mobile menu if open
+        if (window.innerWidth <= 920 && siteMenu.style.display === 'flex') {
+          siteMenu.style.display = 'none';
+          navToggle.setAttribute('aria-expanded','false');
+        }
+      }
+    });
+  });
+
+  // simple reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+      }
+    });
+  }, {threshold: 0.12});
+
+  document.querySelectorAll('.card, .section-header, .person, .event').forEach(el => {
+    observer.observe(el);
+  });
+});
+
+
+
+================================================================
